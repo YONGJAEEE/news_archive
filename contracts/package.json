@@ -1,0 +1,1 @@
+{"private":true,"scripts":{"test":"hardhat test","node":"hardhat node","deploy":"hardhat run scripts/deploy.cjs --network localhost"},"devDependencies":{"hardhat":"2.28.0","@nomicfoundation/hardhat-ethers":"3.1.0","ethers":"6.15.0","solc":"0.8.28"}}
